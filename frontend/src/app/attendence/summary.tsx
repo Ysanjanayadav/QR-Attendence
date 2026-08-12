@@ -127,7 +127,7 @@ export default function AdminSummary() {
                 <Text style={[styles.badgeLabel, { color: "#059669" }]}>Present</Text>
               </View>
               <View style={[styles.badge, { backgroundColor: "#FFE4E6" }]}>
-                <Text style={[styles.badgeValue, { color: "#E11D48" }]}>{item.absent}</Text>
+                <Text style={[styles.badgeValue, { color: "#E11D48"``    }]}>{item.absent}</Text>
                 <Text style={[styles.badgeLabel, { color: "#E11D48" }]}>Absent</Text>
               </View>
               <View style={[styles.badge, { backgroundColor: "#E0F2FE" }]}>
